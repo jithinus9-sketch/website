@@ -1,0 +1,436 @@
+ body{
+  margin: 0;
+  color: white;
+  /* background: #00000055; */
+  /* background-image: url("people-working-tech-brand-together.jpg"); */
+
+
+}
+
+.hero{
+background: linear-gradient(rgba(0, 0, 0, .5), rgba(0, 0, 0, 0.5)), url(people-working-tech-brand-together.jpg);  height:200%;
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position:center;
+  background-attachment: fixed;
+}
+.join{
+    display: flex;
+    justify-content:space-around;
+    align-items: center;
+    padding:10px 0px;
+    position: absolute;
+    width:100%;
+    top: 0;
+    word-spacing: 50px;
+    font-size: 20px;
+    position: sticky;
+    top: 0px;
+
+    background-color: black;
+    height: 5vh;
+    
+
+}
+.logo{
+    background-image: url(logo.png);
+    height: inherit;
+    width: 350px;
+    background-size: 100% 100%;
+    background-position: left;
+    background-repeat: no-repeat;
+
+}
+.btn{
+    width: 200px;
+    border-radius: 20px;
+    background-color:rgba(60, 238, 10, 0.875) ;
+    color: white;
+    padding: 15px;
+    border: 0;
+}
+.word{
+    text-align: left;
+    margin: 60px;
+    border-radius: 50px;
+    padding: 60px;
+    font-size: 30px;
+
+}
+.mainword{
+    text-align: left;
+    /* margin: 30px; */
+    border-radius: 30px;
+    /* padding: 30px; */
+    font-size: 20px;
+    margin-left: 150px;
+    margin:100px
+}
+.word h1 span{
+    color: #ff6f3c;
+}
+.btn1{
+    font-size: 25px;
+    border-radius: 10px;
+    padding: 5px;
+    background-color: rgba(60, 238, 10, 0.875);
+    color: white;
+    border: none;
+    box-sizing: border-box;
+    margin-left: 150px;
+    margin: 30px;
+
+}
+.btn2{
+    font-size: 25px;
+    border-radius: 10px;
+    padding: 5px;
+    background-color:orangered ;
+    color: white;
+    border: none;
+    margin-left:100px;
+    box-sizing: border-box;
+}
+.select{
+    /* border: 2px solid red; */
+    outline: none;
+    border: none;
+    background: transparent;
+    color: white;
+ 
+}
+.mainword1{
+    color: black;
+}
+.words{
+    background-color: #ffffff;
+    padding: 40px;
+    margin: 20px;
+    border-radius: 30px;
+    /* display: flex; */
+    column-gap: 20px;
+    display: grid;
+    grid-template-columns: 50% 50%;
+    
+
+   
+}
+.mainword1{
+    font-size: 20px;
+    margin-top: 0px;
+    margin-bottom: 10px;
+    border: 1px solid rgb(137, 94, 94);
+    box-shadow: 1px 1px 1px;
+    /* width: px; */
+}
+.word h2 {
+    color: #666;
+    font-size: 14px;
+    margin: 0px;
+    margin-bottom: 10px;
+}
+.para{
+    height: 200px;
+     text-align: left;
+    margin: 60px;
+    border-radius: 50px;
+    padding: 60px;
+    font-size: 30px;
+
+
+    
+}
+.para h2 span{
+    color:rgb(14, 209, 70);
+    
+}
+.paragrah{
+    background: linear-gradient(rgba(0, 0, 0, .5), rgba(0, 0, 0, 0.5)), url(people-working-tech-brand-together.jpg);  height:200%;;
+    background-size: cover;
+  background-repeat: no-repeat;
+  background-position:center;
+  background-attachment: fixed;
+
+
+
+}
+.btn3{
+     font-size: 25px;
+    border-radius: 10px;
+    padding: 10px;
+    background-color: rgba(60, 238, 10, 0.875);
+    color: white;
+    border: none;
+    box-sizing: border-box;
+    margin-right: 50px;
+
+
+}
+.btn4{
+    font-size: 25px;
+    border-radius: 10px;
+    padding: 10px;
+    background-color:orangered ;
+    color: white;
+    border: none;
+    text-align: right;
+    justify-content: right;
+
+}
+.buttons{
+     position: absolute;
+  top: 220%;
+  right: 0;
+  gap: 1px;
+
+}
+.white{
+    color: #ff6f3c;
+    text-align: center;
+    font-size: 20px;
+
+}
+.green{
+    color: black;
+    text-align: center;
+    font-size: 30px;
+}
+.tab{
+    display: flex;
+
+}
+.design1{
+    padding: 40px;
+    margin: 50px;
+    border-radius: 50px;
+    column-gap: 30px;
+    display: flex;
+
+}
+.design2{
+     font-size: 25px;
+    margin-top: 0px;
+    margin-bottom: 0px;
+    border:none;
+    box-shadow: 1px 1px 1px white;
+
+}
+.content {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  align-items: flex-start;  
+
+}
+
+.left {
+  flex: 1.2;
+  overflow-x: auto;
+  color: black;
+  margin-bottom: 20px;
+  font-size: 20px;
+}
+table {
+  border-collapse: collapse;
+  background: #fff;
+  border-radius: 14px;
+}
+.th, td {
+  padding: 30px;
+  text-align: left;
+  border-bottom: 1px solid #eee;
+}
+.design2:hover{
+    color: #ff6f3c;
+}
+.right h3{
+    color: black;
+    font-size: 30px;
+    
+}
+.right p {
+  color:black;
+  font-size: 15px;
+
+}
+.light{
+      font-size: 25px;
+    border-radius: 10px;
+    padding: 10px;
+    background-color: rgba(60, 238, 10, 0.875);
+    color: white;
+    border: none;
+    box-sizing: border-box;
+    margin-right: 50px;
+
+}
+.img{
+    background: #0a2342;
+    color: #fff;
+    display: flex;
+    justify-content: left;
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    height: 90vh;
+}
+.select2{
+    color: #ff4b2b;
+    font-size: 20px;
+    letter-spacing:2px;
+
+
+}h1{
+    margin: 70px;
+}
+.row{
+    /* display: flex; */
+    gap: 30px;
+    margin-bottom: 30px;
+}
+.group{
+    display: flex;
+    flex-direction: column;
+    /* margin-bottom: 40px; */
+
+}
+/* label{
+    margin-bottom: 5px;
+} */
+input,select{
+    padding: 10px;
+    border-radius: 5px;
+    border: none;
+    outline: none;
+    color: #333;
+}
+.select1{
+    
+
+}.port{
+    text-align: center;
+    width: 80%;
+    min-width: 100vh;
+}
+.heading{
+    color: #ff6f3c;
+    font-weight: 600;
+    margin-bottom: 8px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+.online{
+    font-size: 3rem;
+    color: #222;
+    font-weight:700;
+    margin-bottom: 40px;
+}
+.card{
+    display: flex;
+    text-align: start;
+    /* justify-content: space-between; */
+    background: #fff;
+    border-radius:15px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+    overflow: hidden;
+    /* padding: 40px; */
+    height: 200px;
+    margin-left: 250px;
+    margin-bottom: 50px;
+}
+.icon{
+    text-align: left;
+    padding-right: 30px;
+    flex: 1;
+}
+.text{
+    font-style: italic;
+    color: #555;
+    margin-bottom: 20px;
+    line-height: 1.6;
+}
+.name{
+    font-weight: 700;
+    color: #111;
+}
+.position{
+    color: #2b59c3;
+    font-size: 0.9rem;
+}
+
+.image{
+    /* width: 160px; */
+    /* height: 160px; */
+    border-radius: 12px;
+    object-fit: cover;
+}
+.footer{
+    display: flex;
+    background-color: #0d2850;
+    color:white;
+    text-align: center;
+    padding: 80px;
+    background: linear-gradient(180deg,#123d7a 0%,#0d2850 100%);
+    gap: 20px;
+    /* height: 70px; */
+}
+.footerbigbox{
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+    flex-wrap: wrap;
+    margin-bottom: 10px;
+    
+    
+}
+.bigbox{
+    font-size: 20px;
+    font-weight: bold;
+    color: #a8b3cf;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    
+
+
+}
+.copyright{
+
+}
+
+.inputttt{
+    background-color: transparent;
+}
+.tablewhitebg{
+background-color: rgba(255, 255, 255, 0.450);
+/* margin: none; */
+border: none;
+outline: none;
+}
+.copyright{
+    background-color: #0d2850;
+    text-align: center;
+    height: 100px;
+    padding: 30px;
+    color: #fff;
+    margin: 0px;
+}
+.copyright p {
+    color: #e7e7e7;
+
+}
+.para1{
+    color: orangered;
+}
+.submit{
+    color: orangered;
+}
+.oddone{
+    font-size: 25px;
+    border-radius: 30px;
+    padding: 5px;
+    background-color: orangered;
+    color: white;
+    border: none;
+    margin-right: 50px;
+    width: 130px;
+}
